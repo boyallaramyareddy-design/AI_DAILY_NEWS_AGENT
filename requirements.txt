@@ -1,0 +1,50 @@
+
+# Google Gemini
+google-genai>=1.30.0
+
+# Environment Variables
+python-dotenv>=1.1.0
+
+# HTTP Requests
+requests>=2.32.3
+
+# RSS Feed Parser
+feedparser>=6.0.11
+
+# Task Scheduler
+APScheduler>=3.11.0
+
+# PDF Generation
+reportlab>=4.4.1
+
+# HTML Templates
+Jinja2>=3.1.6
+
+# Telegram Bot
+python-telegram-bot>=22.3
+
+# Email Validation (Optional)
+email-validator>=2.2.0
+
+# Date & Time
+python-dateutil>=2.9.0
+
+# Logging (Optional)
+colorlog>=6.9.0
+
+# Data Handling (Optional)
+pandas>=2.3.0
+
+# AI Tokenizer (Optional)
+tiktoken>=0.9.0
+
+tenacity
+feedparser
+tenacity
+python-dotenv
+google-genai
+reportlab
+python-telegram-bot
+apscheduler
+google-genai
+schedule

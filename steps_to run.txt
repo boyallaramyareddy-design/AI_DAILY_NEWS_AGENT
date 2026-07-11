@@ -1,0 +1,72 @@
+pip install python-dotenv
+pip install google-genai
+python agents/news_agent.py
+python app.py
+
+https://myaccount.google.com/apppasswords
+
+AI_Daily_News_Agent/
+│
+├── app.py
+├── config.py
+├── database.py
+├── logger.py
+├── requirements.txt
+├── README.md
+├── Dockerfile
+├── .env
+│
+├── agents/
+│   ├── news_agent.py
+│   ├── summarizer_agent.py
+│   ├── report_agent.py
+│   ├── email_agent.py
+│   ├── telegram_agent.py
+│   └── scheduler_agent.py
+│
+├── database/
+│      news.db
+│
+├── logs/
+│      app.log
+│
+└── reports/
+
+
+
+
+
+
+AI_Daily_News_Agent/
+│
+├── app.py
+├── config.py
+├── logger.py
+├── database.py
+├── requirements.txt
+├── .env
+│
+├── agents/
+│   ├── news_agent.py
+│   ├── categorizer_agent.py
+│   ├── summarizer_agent.py
+│   ├── report_agent.py
+│   ├── email_agent.py
+│   ├── telegram_agent.py
+│   ├── scheduler_agent.py
+│   └── duplicate_agent.py
+│
+├── database/
+│     news.db
+│
+├── reports/
+├── logs/
+└── README.md
+
+Given your previous work on RAG, Gemini, and automation projects, this would make an excellent portfolio project. I would build it in three phases:
+
+Phase 1: Live search + RSS + Gemini summary + PDF + Email + Telegram.
+Phase 2: Dashboard + duplicate detection + AI categorization + logging.
+Phase 3: WhatsApp integration, Docker deployment, CI/CD, analytics, and PostgreSQL.
+
+This phased approach produces a realistic, production-style AI application while keeping each stage manageable and demonstrable.
